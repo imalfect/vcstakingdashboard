@@ -4,5 +4,12 @@
 		"env": {
 			"ENABLE_EXPERIMENTAL_COREPACK": "1"
 		}
-	}
+	},
+	"redirects": [
+		{
+			"source": "/(.*)",
+			"destination": "https://www.vinuchain.org/staking",
+			"permanent": false
+		}
+	]
 }
